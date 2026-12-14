@@ -9,7 +9,6 @@ settings:
     TARGETED_DEVICE_FAMILY: "1,2"
     GENERATE_INFOPLIST_FILE: YES
     INFOPLIST_KEY_CFBundleDisplayName: FBQR Companion
-    INFOPLIST_KEY_NSCameraUsageDescription: "Camera access is not used by this starter app."
 targets:
   FBQRCompanion:
     type: application
